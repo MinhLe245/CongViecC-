@@ -1,0 +1,59 @@
+﻿@using QLCongViec.ViewModel
+@model TaskItemViewModel
+
+<!-- Modal Update -->
+<div class="modal fade" id="updateModal_@Model.Response.Id" tabindex="-1" aria-labelledby="updateModalLabel_@Model.Response.Id" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content rounded-4 shadow-lg border-0">
+            <div class="modal-header bg-primary text-white rounded-top-4">
+                <h5 class="modal-title fw-bold" id="updateModalLabel_@Model.Response.Id">
+                    <i class="fa-solid fa-pen-to-square me-2"></i> Cập nhật Task Item
+                </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body p-4">
+                <form asp-action="Update" asp-controller="TaskItem" method="post">
+                    @* Hidden giữ Id *@
+                    <input type="hidden" asp-for="Request.Id" value="@Model.Response.Id" />
+
+                    <!-- Tên công việc -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Tên công việc</label>
+                        <input asp-for="Request.Name" class="form-control shadow-sm" placeholder="Nhập tên công việc"
+                               value="@Model.Response.Name" />
+                        <span asp-validation-for="Request.Name" class="text-danger"></span>
+                    </div>
+
+                    <!-- Tiến độ -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Tiến độ</label>
+                        <select asp-for="Request.IsCompleted" class="form-select shadow-sm">
+                            <option value="false" selected="@(Model.Response.IsCompleted == false)">Chưa hoàn thành</option>
+                            <option value="true" selected="@(Model.Response.IsCompleted == true)">Hoàn thành</option>
+                        </select>
+                    </div>
+
+                    <!-- Tag -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Danh mục Tag</label>
+                        <select asp-for="Request.TagId" class="form-select shadow-sm"
+                                asp-items="@(new SelectList(Model.Tags, "Id", "Name", Model.Response.TagId))">
+                            <option value="">-- Chọn Tag --</option>
+                        </select>
+                    </div>
+
+                    <!-- Nút bấm -->
+                    <div class="d-flex justify-content-end gap-2">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                            <i class="fa-solid fa-xmark"></i> Bỏ qua
+                        </button>
+                        <button type="submit" class="btn btn-success">
+                            <i class="fa-solid fa-floppy-disk"></i> Lưu thay đổi
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

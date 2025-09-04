@@ -1,0 +1,79 @@
+﻿@model QLSach.ViewModel.ProductViewModel
+
+<h2>Danh sách sản phẩm</h2>
+<div class="d-flex justify-content-end mb-3">
+    <a asp-controller="Product" asp-action="Create" class="btn btn-primary">
+        <i class="fa-solid fa-plus"></i> Thêm mới
+    </a>
+</div>
+
+<div class="search-box mb-3">
+    <form method="get" class="form-inline">
+        <input class="form-control mr-2" type="text" name="keyword"
+               value="@Context.Request.Query["keyword"]" placeholder="Tìm kiếm...">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+    </form>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>Mã sách</th>
+            <th>Tên sách</th>
+            <th>Mô tả</th>
+            <th>Giá</th>
+            <th>Loại</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if(Model.Products != null)
+        {
+            int i = (Model.PageIndex - 1) * Model.PageSize;
+            @foreach (var p in Model.Products)
+            {
+                <tr>
+                    <td>@(++i)</td>
+                    <td>@p.Id</td>
+                    <td>@p.Name</td>
+                    <td>@p.Description</td>
+                    <td>@p.Price</td>
+                    <td>@p.CategoryName</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@p.Id" class="btn btn-success btn-sm">
+                            <i class="fa-solid fa-pencil"></i> Sửa
+                        </a>
+                        <a asp-action="Delete" asp-route-id="@p.Id" class="btn btn-danger btn-sm">
+                            <i class="fa-solid fa-trash"></i> Xóa
+                        </a>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+
+                <td colspan="3">Khong co san pham nao!</td>
+            </tr>
+        }
+
+    </tbody>
+</table>
+<nav aria-label="Page navigation example">
+    <ul class="pagination">
+        <li class="page-item @(Model.PageIndex <= 1 ? "disabled" : "")">
+            <a class="page-link" href="?pageIndex=@(Model.PageIndex - 1)">Back</a>
+        </li>
+
+        @for (int i= 1;i <= Model.PageCount;i++){
+            <li class="page-item" @(i==Model.PageIndex?"active":"")>
+                <a class="page-link" href="?pageIndex=@(i)">@(i)</a></li>
+        }
+        <li class="page-item @(Model.PageIndex >= Model.PageCount ? "disabled" : "")">
+            <a class="page-link" href="?pageIndex=@(Model.PageIndex + 1)">Next</a>
+        </li>
+
+    </ul>
+</nav>

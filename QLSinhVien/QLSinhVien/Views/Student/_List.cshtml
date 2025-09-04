@@ -1,0 +1,87 @@
+﻿@model QLSinhVien.ViewModel.StudentViewModel
+
+<div class="card shadow-sm rounded-4 p-4 mb-4">
+    <h3 class="mb-4 text-primary fw-bold text-center">Danh sách Sinh Vien</h3>
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+            <thead class="table-light">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Mã Sinh Viên</th>
+                    <th scope="col">Họ Tên</th>
+                    <th scope="col">Ngày sinh</th>
+                    <th scope="col">Số điện thoại </th>
+                    <th scope="col">Lớp</th>
+                    <th scope="col">Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Students != null && Model.Students.Any())
+                {
+                    var stt = 1;
+                    foreach (var item in Model.Students)
+                    {
+                        <tr>
+                            <td>@stt</td>
+                            <td>@item.Id</td>
+                            <td>@item.Name</td>
+                            <td>@item.DateOfBirth</td>
+                            <td>@item.NumberPhone</td>
+                            <td>@item.ClassName</td>
+                            <td>
+                                <button type="button" class="btn btn-sm btn-warning" data-bs-toggle="modal" data-bs-target="#updateModal_@item.Id">
+                                    Edit
+                                </button>
+                                <button type="button" class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal_@item.Id">
+                                    Delete
+                                </button>
+                            </td>
+                        </tr>
+                        stt++;
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="4" class="text-center text-muted">Không có dữ liệu</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <!--Phân trang-->
+    <nav aria-label="Page navigation example">
+        <ul class="pagination justify-content-center">
+
+            <li class="page-item @(Model.PageIndex == 1 ? "disabled" : "")">
+                <a class="page-link"
+                   asp-action="Index"
+                   asp-controller="Student"
+                   asp-route-pageIndex="@(Model.PageIndex - 1)"
+                   asp-route-pageSize="@Model.PageSize">Previous</a>
+            </li>
+
+            @for (int i = 1; i <= Model.PageCount; i++)
+            {
+                <li class="page-item @(Model.PageIndex == i ? "active" : "")">
+                    <a class="page-link"
+                       asp-action="Index"
+                       asp-controller="Student"
+                       asp-route-pageIndex="@i"
+                       asp-route-pageSize="@Model.PageSize">@i</a>
+                </li>
+            }
+
+            <li class="page-item @(Model.PageIndex == Model.PageCount ? "disabled" : "")">
+                <a class="page-link"
+                   asp-action="Index"
+                   asp-controller="Student"
+                   asp-route-pageIndex="@(Model.PageIndex + 1)"
+                   asp-route-pageSize="@Model.PageSize">Next</a>
+            </li>
+
+        </ul>
+    </nav>
+
+
+</div>

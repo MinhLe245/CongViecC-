@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QLCongViec", "QLCongViec\QLCongViec.csproj", "{483E38DB-026A-4855-B274-E2E6E2662B40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{483E38DB-026A-4855-B274-E2E6E2662B40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{483E38DB-026A-4855-B274-E2E6E2662B40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{483E38DB-026A-4855-B274-E2E6E2662B40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{483E38DB-026A-4855-B274-E2E6E2662B40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D4AECA2-4511-4B90-B135-21D4CA5FC632}
+	EndGlobalSection
+EndGlobal

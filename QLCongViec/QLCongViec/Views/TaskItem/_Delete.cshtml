@@ -1,0 +1,40 @@
+﻿@using QLCongViec.ViewModel
+@model TaskItemViewModel
+
+<!-- Modal Delete -->
+<div class="modal fade" id="deleteModal_@Model.Response.Id" tabindex="-1" aria-labelledby="deleteModalLabel_@Model.Response.Id" aria-hidden="true">
+    <div class="modal-dialog">
+        <form asp-action="Delete" asp-controller="TaskItem" method="post">
+            <div class="modal-content rounded-4 shadow">
+                <!-- Modal Header -->
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title fw-bold" id="deleteModalLabel_@Model.Response.Id">
+                        <i class="fa-solid fa-trash me-2"></i> Xóa Task Item
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <!-- Modal Body -->
+                <div class="modal-body">
+                    <p class="fw-semibold text-danger">
+                        Bạn có chắc muốn xóa <span class="fw-bold text-dark">"@Model.Response.Name"</span> không?
+                    </p>
+                </div>
+
+                <!-- Modal Footer -->
+                <div class="modal-footer">
+                    <!-- Gửi Id để controller nhận được -->
+                    <input type="hidden" asp-for="Request.Id" value="@Model.Response.Id" />
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fa-solid fa-xmark me-1"></i> Bỏ qua
+                    </button>
+
+                    <button type="submit" class="btn btn-danger">
+                        <i class="fa-solid fa-check me-1"></i> Đồng ý
+                    </button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>

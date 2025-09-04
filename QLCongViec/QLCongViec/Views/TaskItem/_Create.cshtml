@@ -1,0 +1,56 @@
+﻿@using QLCongViec.ViewModel
+@model TaskItemViewModel
+
+<form id="createForm" asp-action="Create" method="post" enctype="multipart/form-data">
+    <div class="modal-content rounded-4 shadow">
+        <!-- Modal Header -->
+        <div class="modal-header bg-primary text-white">
+            <h5 class="modal-title fw-bold" id="exampleModalLabel">
+                <i class="fa-solid fa-plus-circle me-2"></i> Thêm mới Task Item
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="modal-body">
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Danh mục Tag <span class="text-danger">*</span></label>
+                <select asp-for="Request.TagId" class="form-select">
+                    @if (Model.Tags != null)
+                    {
+                        foreach (var tg in Model.Tags)
+                        {
+                            <option value="@tg.Id">@tg.Name</option>
+                        }
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Tên Task Item <span class="text-danger">*</span></label>
+                <input asp-for="Request.Name" type="text" class="form-control" placeholder="Nhập tên sản phẩm" />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Tiến độ</label>
+                <select asp-for="Request.IsCompleted" class="form-control">
+                    <option value="false">Chưa hoàn thành</option>
+                    <option value="true">Hoàn thành</option>
+                </select>
+            </div>
+           
+            </div>
+          
+
+            
+
+           
+
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Bỏ qua</button>
+            <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-check me-2"></i> Đồng ý
+            </button>
+        </div>
+    </div>
+</form>

@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ASP.NET Core\\QLSinhVien\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\viewmodel\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\viewmodel\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\dto\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\views\\class\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\views\\class\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\views\\student\\_list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\views\\student\\_list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|f:\\asp.net core\\qlsinhvien\\qlsinhvien\\migrations\\20250901131028_taolapcsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D5AC8DA-AB72-4BB8-A961-6E2DD04FF09A}|QLSinhVien\\QLSinhVien.csproj|solutionrelative:qlsinhvien\\migrations\\20250901131028_taolapcsdl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 466,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLSinhVien\\Views\\Student\\Index.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "QLSinhVien\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T09:04:32.59Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\ViewModel\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\ViewModel\\StudentViewModel.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\ViewModel\\StudentViewModel.cs",
+              "RelativeToolTip": "QLSinhVien\\ViewModel\\StudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:04:45.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_List.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Student\\_List.cshtml",
+              "RelativeDocumentMoniker": "QLSinhVien\\Views\\Student\\_List.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Student\\_List.cshtml",
+              "RelativeToolTip": "QLSinhVien\\Views\\Student\\_List.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAcwDcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T13:49:16.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QLSinhVien\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QLSinhVien\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T13:47:48.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Class\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLSinhVien\\Views\\Class\\Index.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Views\\Class\\Index.cshtml",
+              "RelativeToolTip": "QLSinhVien\\Views\\Class\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T13:47:13.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentDTO.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\DTO\\StudentDTO.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\DTO\\StudentDTO.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\DTO\\StudentDTO.cs",
+              "RelativeToolTip": "QLSinhVien\\DTO\\StudentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:05:23.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\Controllers\\StudentController.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "QLSinhVien\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:05:01.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\Models\\Student.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Models\\Student.cs",
+              "RelativeToolTip": "QLSinhVien\\Models\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T09:09:43.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\Models\\Class.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Models\\Class.cs",
+              "RelativeToolTip": "QLSinhVien\\Models\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T12:52:11.99Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 43,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250901131028_TaoLapcsdl.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Migrations\\20250901131028_TaoLapcsdl.cs",
+              "RelativeDocumentMoniker": "QLSinhVien\\Migrations\\20250901131028_TaoLapcsdl.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLSinhVien\\QLSinhVien\\Migrations\\20250901131028_TaoLapcsdl.cs",
+              "RelativeToolTip": "QLSinhVien\\Migrations\\20250901131028_TaoLapcsdl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:10:29.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

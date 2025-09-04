@@ -1,0 +1,59 @@
+﻿@model List<WebN1.Models.Product>
+@{
+    ViewData["Title"] = "Quản lý sản phẩm";
+}
+
+<h2>Quản lý sản phẩm</h2>
+
+<form asp-action="CreateInline" method="post" class="row mb-4">
+    <div class="col-md-2">
+        <input name="Name" class="form-control" placeholder="Tên sản phẩm" />
+    </div>
+    <div class="col-md-2">
+        <input name="Price" type="number" class="form-control" placeholder="Giá" />
+    </div>
+    <div class="col-md-3">
+        <input name="Description" class="form-control" placeholder="Mô tả" />
+    </div>
+    <div class="col-md-3">
+        <select name="CategoryId" class="form-control">
+            <option value="">-- Loại --</option>
+            @foreach (var cat in ViewBag.Categories)
+            {
+                <option value="@cat.Id">@cat.Name</option>
+            }
+        </select>
+    </div>
+    <div class="col-md-2">
+        <button type="submit" class="btn btn-success w-100">Thêm</button>
+    </div>
+</form>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>ID<th>
+            <th>Tên</th>
+            <th>Giá</th>
+            <th>Mô tả</th>
+            <th>Loại</th>
+            <th>Hành động</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Id</td>
+                <td>@p.Name</td>
+                <td>@p.Price.ToString("N0") VNĐ</td>
+                <td>@p.Description</td>
+                <td>@p.Category?.Name</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@p.Id" class="btn btn-sm btn-primary">Sửa</a>
+                    <a asp-action="Delete" asp-route-id="@p.Id" class="btn btn-sm btn-danger" onclick="return confirm('Bạn có chắc muốn xoá?')">Xoá</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

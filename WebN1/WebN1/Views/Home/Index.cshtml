@@ -1,0 +1,40 @@
+﻿@model WebN1.Models.HomeViewModel
+
+<div class="row">
+    <div class="col-md-3">
+        <h4>Loại sản phẩm</h4>
+        <ul class="list-group">
+            @foreach (var c in Model.Categories)
+            {
+                <li class="list-group-item">
+                    <a href="?categoryId=@c.Id">@c.Name</a>
+                </li>
+            }
+        </ul>
+    </div>
+
+    
+    <div class="col-md-9">
+        <h4>Danh sách sản phẩm</h4>
+        <div class="row">
+            @foreach (var p in Model.Products)
+            {
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">@p.Name</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">@p.Price.ToString("N0") VNĐ</h6>
+                            <p class="card-text">@p.Description</p>
+                            <p class="card-text">
+                                <small class="text-muted">Loại: @p.Category?.Name</small>
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="#" class="btn btn-primary w-100">Mua</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

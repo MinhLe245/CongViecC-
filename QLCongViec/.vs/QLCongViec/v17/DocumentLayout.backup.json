@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\ASP.NET Core\\QLCongViec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\controllers\\taskitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\controllers\\taskitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\taskitem\\_update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\taskitem\\_update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\taskitem\\_list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\taskitem\\_list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\taskitem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\taskitem\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\taskitem\\_delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\taskitem\\_delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\taskitem\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\taskitem\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\tag\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\tag\\_create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\tag\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\tag\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\tag\\_list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\tag\\_list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\viewmodel\\taskitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\viewmodel\\taskitemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\dto\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\dto\\taskitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|f:\\asp.net core\\qlcongviec\\qlcongviec\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{483E38DB-026A-4855-B274-E2E6E2662B40}|QLCongViec\\QLCongViec.csproj|solutionrelative:qlcongviec\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 404,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T03:14:49.014Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_List.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Tag\\_List.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\Tag\\_List.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Tag\\_List.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\Tag\\_List.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAmwDwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T03:26:24.028Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Delete.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_Delete.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\TaskItem\\_Delete.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_Delete.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\TaskItem\\_Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T05:00:43.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Update.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_Update.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\TaskItem\\_Update.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_Update.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\TaskItem\\_Update.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T04:59:15.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Create.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_Create.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\TaskItem\\_Create.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_Create.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\TaskItem\\_Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T04:37:35.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskItemDTO.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\DTO\\TaskItemDTO.cs",
+              "RelativeDocumentMoniker": "QLCongViec\\DTO\\TaskItemDTO.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\DTO\\TaskItemDTO.cs",
+              "RelativeToolTip": "QLCongViec\\DTO\\TaskItemDTO.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T03:36:25.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_List.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_List.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\TaskItem\\_List.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\_List.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\TaskItem\\_List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T03:26:18.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Tag\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\Tag\\Index.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Tag\\Index.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\Tag\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T03:24:14.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskItemViewModel.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\ViewModel\\TaskItemViewModel.cs",
+              "RelativeDocumentMoniker": "QLCongViec\\ViewModel\\TaskItemViewModel.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\ViewModel\\TaskItemViewModel.cs",
+              "RelativeToolTip": "QLCongViec\\ViewModel\\TaskItemViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T03:17:02.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskItemController.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Controllers\\TaskItemController.cs",
+              "RelativeDocumentMoniker": "QLCongViec\\Controllers\\TaskItemController.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Controllers\\TaskItemController.cs",
+              "RelativeToolTip": "QLCongViec\\Controllers\\TaskItemController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAIwGwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T03:16:24.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\TaskItem\\Index.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\TaskItem\\Index.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\TaskItem\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-04T03:15:32.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Create.cshtml",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Tag\\_Create.cshtml",
+              "RelativeDocumentMoniker": "QLCongViec\\Views\\Tag\\_Create.cshtml",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Views\\Tag\\_Create.cshtml",
+              "RelativeToolTip": "QLCongViec\\Views\\Tag\\_Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T15:22:03.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "QLCongViec\\Models\\AppDbContext.cs",
+              "ToolTip": "F:\\ASP.NET Core\\QLCongViec\\QLCongViec\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "QLCongViec\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:25:39.635Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 105,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
